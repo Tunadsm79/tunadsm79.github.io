@@ -20,7 +20,13 @@ h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:clamp(20px,2.2vw,24px);letter-s
 .k::before{content:"";width:28px;height:2px;background:currentColor}
 .lead{font-size:clamp(17px,1.7vw,20px);color:var(--mute);max-width:62ch;margin:14px 0 0}
 section{scroll-margin-top:60px;padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
-section.alt{background:var(--alt)}
+section.alt{background:#ebe8e1;position:relative;padding-top:calc(clamp(48px,7vw,88px) + 40px);padding-bottom:calc(clamp(48px,7vw,88px) + 40px);border-top:0}
+section.alt::before,section.alt::after{content:"";position:absolute;left:0;right:0;height:56px;background:#fff;pointer-events:none}
+section.alt::before{top:0;clip-path:polygon(0 0,100% 0,0 100%)}
+section.alt::after{bottom:0;clip-path:polygon(100% 0,100% 100%,0 100%)}
+section.alt .wrap{position:relative;z-index:1}
+section.alt + section{border-top:0}
+.diag{position:absolute;left:0;right:0;top:0;height:56px;pointer-events:none}
 .top{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(6px);border-bottom:3px solid var(--amber)}
 .top .wrap{display:flex;align-items:center;gap:14px;min-height:58px}
 .top b{font:900 20px/1 "Saira Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-right:auto}
@@ -85,6 +91,13 @@ figure{margin:0}
 .subh{margin-top:44px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
 .subh h3{font-size:clamp(22px,2.6vw,28px)}
 .subh span{color:var(--mute);font-size:15px}
+.g3l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.g3l a{display:block;text-decoration:none}
+.g3l img{aspect-ratio:1210/465;object-fit:cover;object-position:left center}
+.g3l .lc{display:block;padding:12px 16px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+.g3l .lc b{display:block;color:var(--ink);font-size:15px}
+.g3l a:hover{transform:translateY(-2px);transition:transform .15s}
+@media(max-width:860px){.g3l{grid-template-columns:1fr}}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:18px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
 .flow div{padding:18px;border-right:1px solid var(--line)}.flow div:last-child{border-right:0}
 .flow i{font:900 13px/1 "Saira Condensed",sans-serif;letter-spacing:.16em;color:var(--amber2);font-style:normal}
@@ -161,7 +174,13 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
   <p class="lead">Bilge Rat sells used engines, drives and parts off boats from the Mississippi Gulf Coast. I built the store and the whole system behind it: photograph a part, let AI research it, check the evidence, price it, list it, and track the sale.</p>
   <div class="g2" style="grid-template-columns:1fr">
     <figure class="shot"><img src="br-store.jpg" alt="Bilge Rat Salvage Co. storefront home page: What you see is what ships" loading="lazy"><figcaption><b>The store.</b> My own Shopify store, synced with eBay and approved for Google Shopping.</figcaption></figure>
-    <figure class="shot"><img src="br-listings.jpg" alt="Parts Locker: 488 parts sorted by system and by brand" loading="lazy"><figcaption><b>The listings.</b> 488 parts in the Parts Locker, sorted by system and by brand, each with real photos of the actual part.</figcaption></figure>
+    <figure class="shot"><img src="br-listings.jpg" alt="Parts Locker: 488 parts sorted by system and by brand" loading="lazy"><figcaption><b>The Parts Locker.</b> 488 parts, sorted by system and by brand, each with real photos of the actual part.</figcaption></figure>
+  </div>
+  <div class="subh"><h3>A few real listings</h3><span>Click any one to see it live on the store.</span></div>
+  <div class="g3l">
+    <a class="shot" href="https://bilgeratsalvageco.com/products/yanmar-fresh-water-cooler-mounting-bracket-bare-cast-aluminum"><img src="br-l1.jpg" alt="Listing: Yanmar 119574-44050 Fresh Water Cooler Bracket, $249.99" loading="lazy"><span class="lc"><b>Yanmar fresh water cooler bracket</b>$249.99 · part number in the title</span></a>
+    <a class="shot" href="https://bilgeratsalvageco.com/products/omc-0176372-single-lever-binnacle-remote-control-mechanism-core"><img src="br-l2.jpg" alt="Listing: OMC 0176372 Single-Lever Binnacle Remote Control Mechanism Core, $69.99" loading="lazy"><span class="lc"><b>OMC binnacle remote control</b>$69.99 · sold honestly as a core</span></a>
+    <a class="shot" href="https://bilgeratsalvageco.com/products/carter-0-2208-marine-mechanical-fuel-pump-with-filter-bowl"><img src="br-l3.jpg" alt="Listing: Carter 0-2208 Marine Mechanical Fuel Pump with Filter Bowl, $49.99" loading="lazy"><span class="lc"><b>Carter marine fuel pump</b>$49.99 · condition stated plainly</span></a>
   </div>
 
   <div class="subh"><h3>How a part gets listed</h3><span>Five steps from the shelf to the sale.</span></div>
@@ -198,6 +217,8 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
   <div class="bx">
     <div>
       <figure class="shot"><img src="bx-store.jpg" alt="Biloxi Auto Recycling preview store with shop by vehicle" loading="lazy"><figcaption><b>Their store, their parts.</b> Real listings, searched by year, make and model.</figcaption></figure>
+      <figure class="shot" style="margin-top:18px"><img src="bx-grid.jpg" alt="Biloxi Auto preview: mirrors category with real listings, fitment, Ref numbers and prices" loading="lazy"><figcaption><b>Their listings.</b> Real parts by category, with what each one fits, their Ref number and the price.</figcaption></figure>
+      <figure class="shot" style="margin-top:18px"><img src="bx-part.jpg" alt="Biloxi Auto preview part page: driver side mirror with fit check, price and warranty" loading="lazy"><figcaption><b>A part page.</b> The part photo up front, a fit check against the customer's car, warranty and delivery.</figcaption></figure>
       <figure class="shot" style="margin-top:18px"><img src="bx-shops.jpg" alt="Repair shop account: orders, purchase history and yard alerts" loading="lazy"><figcaption><b>Repair shop accounts.</b> What a body shop sees when it logs in: find by VIN, orders, history and yard alerts.</figcaption></figure>
     </div>
     <div>
