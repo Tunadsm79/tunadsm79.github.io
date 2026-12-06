@@ -47,6 +47,13 @@ section.alt{background:var(--alt)}
 .facts div{padding:18px;border-right:1px solid var(--line);background:#fff;border-top:4px solid var(--amber)}.facts div:last-child{border-right:0}
 .facts b{display:block;font:900 clamp(28px,3vw,36px)/1 "Saira Condensed",sans-serif}.facts span{font-size:14px;color:var(--mute)}
 @media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:0}}
+.day{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:30px;counter-reset:d}
+.day div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:8px;padding:18px;position:relative}
+.day div:last-child{border-top-color:var(--red)}
+.day i{font:900 28px/1 "Saira Condensed",sans-serif;color:var(--amber2);font-style:normal}
+.day b{display:block;font:900 20px/1.05 "Saira Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:10px 0 6px}
+.day p{margin:0;font-size:14.5px;color:var(--mute)}
+@media(max-width:960px){.day{grid-template-columns:1fr 1fr}}@media(max-width:520px){.day{grid-template-columns:1fr}}
 .path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
 .path div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:8px;padding:20px}
 .path div.now{border-top-color:var(--red)}
@@ -112,7 +119,7 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
 <body>
 
 <header class="top"><div class="wrap"><b>Demian San Martin</b>
-<nav><a href="#path">Background</a><a href="#results">Results</a><a href="#bilgerat">Bilge Rat</a><a href="#booth">Photo booth</a><a href="#biloxi">Client work</a><a href="#ai">How I work</a></nav>
+<nav><a href="#today">Built today</a><a href="#bilgerat">Bilge Rat</a><a href="#biloxi">Client work</a><a href="#results">Results</a><a href="#ai">How I work</a><a href="#about">About</a></nav>
 <a class="btn a" href="#contact">Get in touch</a></div></header>
 
 <div class="hero"><div class="wrap">
@@ -120,54 +127,35 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
   <h1>AI automation for small businesses.<br><em>I build the systems behind them.</em></h1>
   <div class="slash"></div>
   <p>I'm Demian San Martin. I set up AI automation for small businesses: the store, the listings, the back office, and the workflow that ties it all together. I build it with AI, and I'm upfront about that. It's how one person delivers what used to take a team.</p>
-  <div class="btns"><a class="btn a" href="#bilgerat">See what I've built</a><a class="btn o" href="#contact">Get in touch</a></div>
+  <div class="btns"><a class="btn a" href="#today">See what I built today</a><a class="btn o" href="#contact">Get in touch</a></div>
   <div class="facts">
     <div><b>+62%</b><span>Net eBay sales in 115 days</span></div>
     <div><b>447+</b><span>Parts listed and live</span></div>
     <div><b>1,240</b><span>Automated tests in my parts system</span></div>
-    <div><b>1</b><span>Person running it</span></div>
+    <div><b>1 day</b><span>Biloxi Auto preview, idea to live</span></div>
   </div>
 </div></div>
 
-<section class="alt" id="path"><div class="wrap">
-  <div class="k">Background</div>
-  <h2>A lot of trades. One thread.</h2>
-  <p class="lead">I've never stayed in one lane. What carries over is learning how a business actually works, where the money leaks, and fixing it.</p>
-  <div class="path">
-    <div><span class="n">Business</span><b>Nightclubs, art and fabric</b><p>Businesses where you deal with people, product and cash every day.</p></div>
-    <div><span class="n">Hands-on</span><b>The trades</b><p>Real work with real tools. I learn by doing.</p></div>
-    <div><span class="n">3 years</span><b>Boatyard manager</b><p>Ran the day-to-day of a boatyard: crews, customers, parts and schedules.</p></div>
-    <div><span class="n">On the road</span><b>Trucking</b><p>Over-the-road with a CDL and my own MC authority. A lot of podcasts, which is where AI caught my attention.</p></div>
-    <div><span class="n">3 years</span><b>Learning AI</b><p>Started as curiosity on the road and became the main tool I build with.</p></div>
-    <div class="now"><span class="n">Now</span><b>Building systems</b><p>I built a salvage parts operation from scratch, my own brand Bilge Rat, and now I build for other local businesses.</p></div>
-  </div>
-  <p class="quote">I don't write code by hand. I design the system, direct the AI that builds it, test it on real work, and run it every day. I say that up front, because it's how one person gets this much done.</p>
-  <a class="next" href="#results">See the results</a>
-</div></section>
 
-<section id="results"><div class="wrap">
-  <div class="k">Results</div>
-  <h2>115 days, side by side</h2>
-  <p class="lead">What happened when I took over the online parts side of a Gulf Coast marine salvage yard and ran it with my system. The yard isn't named here.</p>
-  <div class="res">
-    <div class="bars">
-      <div class="rb"><h4>Net eBay sales <span>+62%</span></h4>
-        <div class="rl"><span>Before</span><i style="width:46%"></i></div><div class="rl a"><span>After</span><i style="width:74.5%"></i></div></div>
-      <div class="rb"><h4>Parts sold <span>+117%</span></h4>
-        <div class="rl"><span>Before</span><i style="width:46%"></i></div><div class="rl a"><span>After</span><i style="width:100%"></i></div></div>
-    </div>
-    <div class="tiles">
-      <div><b>447+</b><span>Parts listed and live</span></div>
-      <div><b>$161K+</b><span>In listed inventory value</span></div>
-      <div><b>115</b><span>Days, compared side by side</span></div>
-      <div><b>1</b><span>Person running it</span></div>
-    </div>
-  </div>
-  <p class="fn">Compared with the same length of time before I started.</p>
-  <a class="next" href="#bilgerat">See the system behind it</a>
-</div></section>
 
-<section class="alt" id="bilgerat"><div class="wrap">
+
+
+
+
+<section class="alt" id="today"><div class="wrap">
+  <div class="k">Built in one day · December 6, 2026</div>
+  <h2>From idea to live in a single day</h2>
+  <p class="lead">This is what working with AI the right way looks like. One person, one day, real tools, and everything below is live.</p>
+  <div class="day">
+    <div><i>01</i><b>Researched the client</b><p>Studied Biloxi Auto Recycling and pulled all 7,040 of their eBay listings through eBay's developer tools.</p></div>
+    <div><i>02</i><b>Built their store</b><p>A store with their real parts, a customer garage, a repair shop portal, an owner dashboard and a growth report.</p></div>
+    <div><i>03</i><b>Put it on Shopify</b><p>Set up a client store in my Shopify Partner account and uploaded the whole thing with Shopify's own tools.</p></div>
+    <div><i>04</i><b>Published it</b><p>Live on its own web address with one click, no password, plus the code on GitHub.</p></div>
+    <div><i>05</i><b>Built this site</b><p>The page you're reading, with real screens from my own business.</p></div>
+  </div>
+  <div class="btns"><a class="btn a" href="https://tunadsm79.github.io/biloxi-auto-preview/">See what I built today</a><a class="next" style="margin-top:0;align-self:center" href="#bilgerat">See the system I run every day</a></div>
+</div></section>
+<section id="bilgerat"><div class="wrap">
   <div class="k">Bilge Rat Salvage Co.</div>
   <h2>My own salvage brand, front to back</h2>
   <p class="lead">Bilge Rat sells used engines, drives and parts off boats from the Mississippi Gulf Coast. I built the store and the whole system behind it: photograph a part, let AI research it, check the evidence, price it, list it, and track the sale.</p>
@@ -201,30 +189,8 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
     <figure class="shot"><img src="br-rules.jpg" alt="Identification rules: what's needed to call a part identified or probable, and the one photo that would settle it" loading="lazy"><figcaption><b>No guessing.</b> When a part can't be identified, the system says why and asks for the one photo that would settle it, instead of making up a part number.</figcaption></figure>
   </div>
   <div class="stack"><span>Shopify</span><span>eBay developer API</span><span>Google Merchant Center</span><span>Vercel web app</span><span>Supabase database</span><span>Cloud worker</span><span>Claude and Gemini AI</span><span>Daily backups</span><span>1,240 automated tests</span></div>
-  <div class="btns"><a class="btn a" href="https://bilgeratsalvageco.com/">Visit the Bilge Rat store</a><a class="next" style="margin-top:0;align-self:center" href="#booth">What's next</a></div>
+  <div class="btns"><a class="btn a" href="https://bilgeratsalvageco.com/">Visit the Bilge Rat store</a><a class="next" style="margin-top:0;align-self:center" href="#biloxi">See client work</a></div>
 </div></section>
-
-<section id="booth"><div class="wrap">
-  <div class="k">Next build</div>
-  <h2>Five-camera photo booth <span class="tag">Planned</span></h2>
-  <p class="lead">Photos are the slowest step and the one buyers judge you by. The booth is designed to shoot a part from every side in one go, the same way every time. It's planned, not built yet.</p>
-  <div class="booth">
-    <div class="spec">
-      <div><b>5</b><span>Cameras: four adjustable corners and one overhead</span></div>
-      <div><b>48 in</b><span>Square table, with a wooden frame about 60 inches tall</span></div>
-      <div><b>2 × 5</b><span>Two rounds of five photos, flipping the part between rounds</span></div>
-      <div><b>1</b><span>White seamless background with diffused light</span></div>
-    </div>
-    <div class="blist"><h3>What I worked out first</h3><ul>
-      <li>The shop laptop, not the cameras, is the main risk: only three USB ports and 8 GB of memory.</li>
-      <li>Five cameras at once isn't guaranteed on Windows, so they're spread across ports and proven with a test first.</li>
-      <li>A cheap 5 MP camera can't read stamped part numbers, so the booth gets 16 MP cameras.</li>
-      <li>Phone close-ups still go in for part numbers and tags.</li>
-    </ul></div>
-  </div>
-  <a class="next" href="#biloxi">See client work</a>
-</div></section>
-
 <section class="alt" id="biloxi"><div class="wrap">
   <div class="k">Client work · Coastal Mississippi Systems</div>
   <h2>Biloxi Auto Recycling preview</h2>
@@ -248,10 +214,51 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
         <li>Put on a Shopify development store and on GitHub Pages.</li>
       </ul></div>
       <div class="btns"><a class="btn a" href="https://tunadsm79.github.io/biloxi-auto-preview/">Open the live preview</a><a class="btn o" href="https://github.com/Tunadsm79/biloxi-auto-preview">See the code</a></div>
+      <a class="next" href="#results">See the results</a>
     </div>
   </div>
 </div></section>
-
+<section id="results"><div class="wrap">
+  <div class="k">Results</div>
+  <h2>115 days, side by side</h2>
+  <p class="lead">What happened when I took over the online parts side of a Gulf Coast marine salvage yard and ran it with my system. The yard isn't named here.</p>
+  <div class="res">
+    <div class="bars">
+      <div class="rb"><h4>Net eBay sales <span>+62%</span></h4>
+        <div class="rl"><span>Before</span><i style="width:46%"></i></div><div class="rl a"><span>After</span><i style="width:74.5%"></i></div></div>
+      <div class="rb"><h4>Parts sold <span>+117%</span></h4>
+        <div class="rl"><span>Before</span><i style="width:46%"></i></div><div class="rl a"><span>After</span><i style="width:100%"></i></div></div>
+    </div>
+    <div class="tiles">
+      <div><b>447+</b><span>Parts listed and live</span></div>
+      <div><b>$161K+</b><span>In listed inventory value</span></div>
+      <div><b>115</b><span>Days, compared side by side</span></div>
+      <div><b>1</b><span>Person running it</span></div>
+    </div>
+  </div>
+  <p class="fn">Compared with the same length of time before I started.</p>
+  <a class="next" href="#booth">What I'm building next</a>
+</div></section>
+<section class="alt" id="booth"><div class="wrap">
+  <div class="k">Next build</div>
+  <h2>Five-camera photo booth <span class="tag">Planned</span></h2>
+  <p class="lead">Photos are the slowest step and the one buyers judge you by. The booth is designed to shoot a part from every side in one go, the same way every time. It's planned, not built yet.</p>
+  <div class="booth">
+    <div class="spec">
+      <div><b>5</b><span>Cameras: four adjustable corners and one overhead</span></div>
+      <div><b>48 in</b><span>Square table, with a wooden frame about 60 inches tall</span></div>
+      <div><b>2 × 5</b><span>Two rounds of five photos, flipping the part between rounds</span></div>
+      <div><b>1</b><span>White seamless background with diffused light</span></div>
+    </div>
+    <div class="blist"><h3>What I worked out first</h3><ul>
+      <li>The shop laptop, not the cameras, is the main risk: only three USB ports and 8 GB of memory.</li>
+      <li>Five cameras at once isn't guaranteed on Windows, so they're spread across ports and proven with a test first.</li>
+      <li>A cheap 5 MP camera can't read stamped part numbers, so the booth gets 16 MP cameras.</li>
+      <li>Phone close-ups still go in for part numbers and tags.</li>
+    </ul></div>
+  </div>
+  <a class="next" href="#ai">How I work</a>
+</div></section>
 <section id="ai"><div class="wrap">
   <div class="k">How I work</div>
   <h2>AI does the typing. I own the result.</h2>
@@ -261,6 +268,12 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
     <div><b>Test on real work</b><p>Over a thousand automated tests, plus real parts through the real workflow. If it isn't tested, it isn't called working.</p></div>
     <div><b>Always a way back</b><p>Daily backups. Database changes get rehearsed, with a way back ready before they go live.</p></div>
   </div>
+</div></section>
+<section class="alt" id="about"><div class="wrap">
+  <div class="k">About me</div>
+  <h2>Before this</h2>
+  <p class="lead">Art and promotion, managing a boatyard, trucking with my own authority, and a few small businesses of my own, like TNT Roadside. Each one taught me how a business really runs. The full story is on my resume.</p>
+  <p class="quote">I don't write code by hand. I design the system, direct the AI that builds it, test it on real work, and run it every day. It's how one person delivers what used to take a team.</p>
 </div></section>
 
 <section class="cta" id="contact"><div class="wrap ctabox">
