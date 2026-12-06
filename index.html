@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demian San Martin · Salvage, e-commerce and AI-built systems</title>
+<meta name="description" content="Demian San Martin, Gulfport, Mississippi. I build parts and e-commerce systems for small businesses, using AI. Founder of Bilge Rat Salvage Co. and Coastal Mississippi Systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Saira+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a0a0b;--card:#fff;--bg:#f4f4f2;--line:#e2e3e0;--mute:#5d6166;--amber:#f0a63a;--amber2:#b45f0f;--red:#d7262e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.6 Archivo,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(18px,4vw,32px)}
+h1,h2,h3{font-family:"Saira Condensed","Archivo Narrow",sans-serif;font-weight:900;letter-spacing:.02em;text-transform:uppercase;line-height:1.02;margin:0}
+h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:clamp(20px,2.2vw,24px);letter-spacing:.03em}
+.k{font:800 13px/1 "Saira Condensed",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--amber2);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.k::before{content:"";width:28px;height:2px;background:currentColor}
+.lead{font-size:clamp(17px,1.7vw,20px);color:var(--mute);max-width:62ch;margin:14px 0 0}
+section{scroll-margin-top:60px;padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
+section.dark{background:var(--ink);color:#e6e7e8;border-top:0}
+section.dark .lead{color:#b9bcbf}section.dark .k{color:var(--amber)}
+/* top */
+.top{position:sticky;top:0;z-index:5;background:#0a0a0bf2;backdrop-filter:blur(6px);border-bottom:3px solid var(--amber)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:58px}
+.top b{font:900 20px/1 "Saira Condensed",sans-serif;letter-spacing:.06em;color:#fff;text-transform:uppercase}
+.top nav{display:flex;gap:4px;overflow-x:auto}
+.top nav a{color:#c9cbcf;text-decoration:none;font:800 13px/1 "Saira Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:10px 10px;white-space:nowrap}
+.top nav a:hover{color:var(--amber)}
+@media(max-width:720px){.top nav{display:none}}
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:clamp(56px,9vw,112px) 0 clamp(48px,7vw,80px)}
+.hero h1{font-size:clamp(44px,7.6vw,92px)}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .slash{width:180px;height:5px;background:linear-gradient(90deg,var(--red),#d7262e00);margin:18px 0 0;transform:skewX(-30deg)}
+.hero p{font-size:clamp(18px,1.9vw,22px);color:#cfd1d3;max-width:58ch;margin:22px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:4px;font:800 15px/1 "Saira Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:2px solid var(--amber);background:var(--amber);color:var(--ink)}
+.btn.o{background:transparent;color:#fff;border-color:#3a3d41}
+.btn.o:hover{border-color:var(--amber)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;border:1px solid #2c2f33;border-radius:8px;overflow:hidden}
+.facts div{padding:18px;border-right:1px solid #2c2f33;background:#111214}.facts div:last-child{border-right:0}
+.facts b{display:block;font:900 clamp(26px,3vw,34px)/1 "Saira Condensed",sans-serif;color:#fff}.facts span{font-size:14px;color:#a7a9ae}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid #2c2f33}}
+/* path */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px;counter-reset:s}
+.path div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:8px;padding:20px}
+.path b{display:block;font:900 22px/1.05 "Saira Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;margin-bottom:8px}
+.path p{margin:0;font-size:15px;color:var(--mute)}
+.path .n{font:800 12px/1 "Saira Condensed",sans-serif;letter-spacing:.18em;color:var(--amber2);text-transform:uppercase;margin-bottom:10px;display:block}
+@media(max-width:900px){.path{grid-template-columns:1fr 1fr}}@media(max-width:520px){.path{grid-template-columns:1fr}}
+.quote{margin:28px 0 0;padding:20px 22px;border-left:5px solid var(--red);background:var(--card);border-radius:0 8px 8px 0;font-size:18px;max-width:780px}
+/* results */
+.res{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;margin-top:30px}
+.bars{background:#141517;border:1px solid #2c2f33;border-radius:10px;padding:24px}
+.rb{margin-bottom:24px}.rb:last-child{margin-bottom:0}
+.rb h4{margin:0 0 10px;color:#fff;font-size:16px;display:flex;justify-content:space-between;align-items:baseline}
+.rb h4 span{font:900 30px/1 "Saira Condensed",sans-serif;color:var(--amber)}
+.rl{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px;align-items:center;margin:7px 0;font-size:13px;color:#b9bcbf}
+.rl i{display:block;height:22px;border-radius:3px;background:#3a3d40}.rl.a i{background:var(--amber)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tiles div{background:#141517;border:1px solid #2c2f33;border-radius:10px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
+.tiles b{font:900 clamp(32px,3.8vw,46px)/1 "Saira Condensed",sans-serif;color:#fff}.tiles span{margin-top:6px;font-size:14px;color:#b9bcbf}
+.fn{font-size:13px;color:#8a8e92;margin-top:16px}
+@media(max-width:860px){.res{grid-template-columns:1fr}}
+/* shots */
+.shot{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 14px 34px -18px #0000004d}
+.shot img{width:100%;height:auto}
+.shot figcaption{padding:14px 18px;font-size:15px;color:var(--mute);border-top:1px solid var(--line)}
+.shot figcaption b{color:var(--ink)}
+figure{margin:0}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.g3{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;margin-top:18px;align-items:start}
+@media(max-width:860px){.g2,.g3{grid-template-columns:1fr}}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:30px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.flow div{padding:18px;border-right:1px solid var(--line)}.flow div:last-child{border-right:0}
+.flow i{font:900 13px/1 "Saira Condensed",sans-serif;letter-spacing:.16em;color:var(--amber2);font-style:normal}
+.flow b{display:block;font-size:17px;margin:6px 0 4px}.flow p{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:860px){.flow{grid-template-columns:1fr}.flow div{border-right:0;border-bottom:1px solid var(--line)}.flow div:last-child{border-bottom:0}}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.stack span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+/* booth */
+.booth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:30px}
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.spec div{background:#141517;border:1px solid #2c2f33;border-radius:10px;padding:18px}
+.spec b{display:block;font:900 clamp(28px,3.2vw,38px)/1 "Saira Condensed",sans-serif;color:var(--amber)}.spec span{font-size:14px;color:#b9bcbf}
+.blist{background:#141517;border:1px solid #2c2f33;border-radius:10px;padding:22px}
+.blist h3{color:#fff;margin-bottom:10px}.blist ul{margin:0;padding-left:20px;color:#cfd1d3}.blist li{margin-bottom:8px}
+.tag{display:inline-block;font:800 12px/1 "Saira Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:3px;background:var(--red);color:#fff;margin-left:10px;vertical-align:middle}
+@media(max-width:860px){.booth{grid-template-columns:1fr}}
+/* biloxi */
+.bx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:30px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card h3{margin-bottom:10px}.card ul{margin:0;padding-left:20px;color:var(--mute)}.card li{margin-bottom:8px}
+@media(max-width:860px){.bx{grid-template-columns:1fr}}
+/* ai */
+.ai{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.ai div{background:#141517;border:1px solid #2c2f33;border-radius:10px;padding:20px}
+.ai b{display:block;color:#fff;font:900 22px/1.05 "Saira Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;margin-bottom:8px}
+.ai p{margin:0;color:#b9bcbf;font-size:15px}
+@media(max-width:860px){.ai{grid-template-columns:1fr}}
+/* contact */
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.contact .btn.o{color:var(--ink);border-color:var(--ink)}
+footer{background:var(--ink);color:#8a8e92;font-size:14px;padding:26px 0;border-top:3px solid var(--amber)}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap"><b>Demian San Martin</b>
+<nav><a href="#path">My path</a><a href="#results">Results</a><a href="#bilgerat">Bilge Rat</a><a href="#booth">Photo booth</a><a href="#biloxi">Biloxi Auto</a><a href="#ai">How I work</a><a href="#contact">Contact</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="k">Gulfport, Mississippi</div>
+  <h1>I know the yard floor.<br><em>I build the system behind it.</em></h1>
+  <div class="slash"></div>
+  <p>I'm Demian San Martin. I've spent my working life around boats, engines and trucks. For the last three years I've been learning AI, and now I use it to build real parts and e-commerce systems for small businesses: the store, the back office, and the workflow that ties them together.</p>
+  <div class="btns"><a class="btn" href="#bilgerat">See what I built</a><a class="btn o" href="https://tunadsm79.github.io/biloxi-auto-preview/">Open a live client preview</a></div>
+  <div class="facts">
+    <div><b>+62%</b><span>net eBay sales in 115 days</span></div>
+    <div><b>447+</b><span>parts listed and live</span></div>
+    <div><b>1,240</b><span>automated tests in my parts system</span></div>
+    <div><b>1</b><span>person running it</span></div>
+  </div>
+</div></div>
+
+<section id="path"><div class="wrap">
+  <div class="k">My path</div>
+  <h2>How I got here</h2>
+  <p class="lead">No computer science degree. Just a lot of years doing the actual work, and a long stretch of highway to learn something new.</p>
+  <div class="path">
+    <div><span class="n">01 · Marine</span><b>Boatyards and engines</b><p>Boatyard management, marine operations and hands-on diesel and outboard work. I know what a part is, where it came off, and what a buyer needs to see.</p></div>
+    <div><span class="n">02 · Trucking</span><b>CDL and my own authority</b><p>Over-the-road driving with my own MC authority. Long hours, lots of podcasts, and that's where AI got my attention.</p></div>
+    <div><span class="n">03 · Learning</span><b>Three years of AI</b><p>I started messing with AI on the road and kept going. Over three years it went from curiosity to the main tool I build with.</p></div>
+    <div><span class="n">04 · Building</span><b>Systems for real businesses</b><p>I built a marine salvage parts operation from scratch, my own brand, Bilge Rat, and now I'm building for other local businesses.</p></div>
+  </div>
+  <p class="quote">I don't write code by hand. I design the system, direct the AI that builds it, test it on real parts, and run it every day. I'm upfront about that, because it's how I get this much done on my own.</p>
+</div></section>
+
+<section class="dark" id="results"><div class="wrap">
+  <div class="k">Results</div>
+  <h2>115 days, side by side</h2>
+  <p class="lead">What happened when I took over the online parts side of a Gulf Coast marine salvage yard and ran it with this system. The yard isn't named here.</p>
+  <div class="res">
+    <div class="bars">
+      <div class="rb"><h4>Net eBay sales <span>+62%</span></h4>
+        <div class="rl"><span>Before</span><i style="width:46%"></i></div><div class="rl a"><span>After</span><i style="width:74.5%"></i></div></div>
+      <div class="rb"><h4>Parts sold <span>+117%</span></h4>
+        <div class="rl"><span>Before</span><i style="width:46%"></i></div><div class="rl a"><span>After</span><i style="width:100%"></i></div></div>
+    </div>
+    <div class="tiles">
+      <div><b>447+</b><span>Parts listed and live</span></div>
+      <div><b>$161K+</b><span>In listed inventory value</span></div>
+      <div><b>115</b><span>Days, compared side by side</span></div>
+      <div><b>1</b><span>Person running it</span></div>
+    </div>
+  </div>
+  <p class="fn">Compared against the same length of time before I started. Bars show change, scaled to the larger period.</p>
+</div></section>
+
+<section id="bilgerat"><div class="wrap">
+  <div class="k">Bilge Rat Salvage Co.</div>
+  <h2>My own salvage brand, front to back</h2>
+  <p class="lead">Bilge Rat sells used marine engines, drives and parts off boats from the Mississippi Gulf Coast. I built the store and the whole system behind it: photograph a part, let AI research it, check the evidence, price it, and list it on eBay and the store.</p>
+  <div class="g2" style="grid-template-columns:1fr">
+    <figure class="shot"><img src="br-store.jpg" alt="Bilge Rat Salvage Co. storefront home page: What you see is what ships" loading="lazy"><figcaption><b>The store.</b> My own Shopify store at <a href="https://bilgeratsalvageco.com/">bilgeratsalvageco.com</a>, synced with eBay and approved for Google Shopping.</figcaption></figure>
+  </div>
+
+  <div class="flow">
+    <div><i>Step 1</i><b>Capture</b><p>Phone app. Start a batch, shoot part after part, tape code on each.</p></div>
+    <div><i>Step 2</i><b>Research</b><p>AI reads the photos and the web for maker, model and part number.</p></div>
+    <div><i>Step 3</i><b>Evidence</b><p>Rules in the code, not the AI, decide what counts as verified.</p></div>
+    <div><i>Step 4</i><b>Review</b><p>I confirm, price from sold data, and approve the listing.</p></div>
+    <div><i>Step 5</i><b>List</b><p>Out to eBay and the store, with bin location on file.</p></div>
+  </div>
+
+  <div class="g2">
+    <figure class="shot"><img src="br-review.jpg" alt="Review queue with tabs: needs you, ready to review, listed on eBay 254" loading="lazy"><figcaption><b>Review desk.</b> Every part moves through confirm, price, listing, approve and eBay. 254 listed on eBay when this was taken.</figcaption></figure>
+    <figure class="shot"><img src="br-ops.jpg" alt="Where every part is: counts by stage, 313 parts in all" loading="lazy"><figcaption><b>Where every part is.</b> One look at the whole pipeline, 313 parts in all.</figcaption></figure>
+  </div>
+  <div class="g3">
+    <figure class="shot"><img src="br-ident.jpg" alt="Part page with eight photos and the AI's identification, each claim tied to a photo" loading="lazy"><figcaption><b>Every claim tied to a photo.</b> The AI only proposes. Each fact points to the photo it came from, and the code decides if it's verified, supported or just a guess.</figcaption></figure>
+    <figure class="shot"><img src="br-engines.jpg" alt="Engines page: each engine numbered, bins moving from dismantling to shelving" loading="lazy"><figcaption><b>Engine teardowns.</b> Each engine gets a number. Its bins move from dismantling to cleaning, photography and shelving, so every part stays tied to the engine it came off.</figcaption></figure>
+  </div>
+  <div class="g2" style="grid-template-columns:1fr">
+    <figure class="shot"><img src="br-rules.jpg" alt="Identification rules: what's needed to call a part identified or probable, and the one photo that would settle it" loading="lazy"><figcaption><b>No guessing.</b> When a part can't be identified, the system says why and asks for the one photo that would settle it, instead of making up a part number.</figcaption></figure>
+  </div>
+  <div class="stack"><span>Shopify</span><span>eBay developer API</span><span>Google Merchant Center</span><span>Vercel web app</span><span>Supabase database</span><span>Cloud worker on a server</span><span>Claude and Gemini AI</span><span>Daily backups</span><span>1,240 automated tests</span></div>
+</div></section>
+
+<section class="dark" id="booth"><div class="wrap">
+  <div class="k">Next build</div>
+  <h2>Five-camera photo booth <span class="tag">Planned</span></h2>
+  <p class="lead">Photos are the slowest step and the one buyers judge you by. The booth is designed to shoot a part from every side in one go, the same way every time. It's planned, not built yet.</p>
+  <div class="booth">
+    <div class="spec">
+      <div><b>5</b><span>Cameras: four adjustable corners and one overhead</span></div>
+      <div><b>48 in</b><span>Square table, with a wooden frame about 60 inches tall</span></div>
+      <div><b>2 × 5</b><span>Two rounds of five photos, flipping the part between rounds</span></div>
+      <div><b>1</b><span>White seamless background with diffused light</span></div>
+    </div>
+    <div class="blist"><h3>What I worked out first</h3><ul>
+      <li>The shop laptop, not the cameras, is the main risk: only three USB ports and 8 GB of memory.</li>
+      <li>Five cameras at once isn't guaranteed on Windows, so the plan spreads them one or two per port and proves it with a test first.</li>
+      <li>A cheap 5 MP camera is fine for overall photos but too coarse to read stamped part numbers, so the booth gets 16 MP cameras.</li>
+      <li>Optional phone close-ups still go in for the part number and tags.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="biloxi"><div class="wrap">
+  <div class="k">Client project · Coastal Mississippi Systems</div>
+  <h2>Biloxi Auto Recycling preview</h2>
+  <p class="lead">A pitch prototype for a Biloxi salvage yard that's been in business since 1976. Everything was built from their public eBay listings. No access to their systems, and nothing in it is live.</p>
+  <div class="bx">
+    <div>
+      <figure class="shot"><img src="bx-store.jpg" alt="Biloxi Auto Recycling preview store with shop by vehicle" loading="lazy"><figcaption><b>Their store, their parts.</b> Real listings, searched by year, make and model.</figcaption></figure>
+      <figure class="shot" style="margin-top:18px"><img src="bx-shops.jpg" alt="Repair shop account: orders, purchase history and yard alerts" loading="lazy"><figcaption><b>Repair shop accounts.</b> What a body shop sees when it logs in: find by VIN, orders, history and alerts when a vehicle comes into the yard.</figcaption></figure>
+    </div>
+    <div>
+      <div class="card"><h3>What I found first</h3><ul>
+        <li>7,040 active eBay listings, pulled through eBay's developer tools.</li>
+        <li>Their listings come from Hollander, the yard software most recyclers run on.</li>
+        <li>Only about 30 of 122 listings I checked lead with a photo of the part itself.</li>
+        <li>They already deliver free to local repair shops, but those shops have no way to order online.</li>
+      </ul></div>
+      <div class="card" style="margin-top:18px"><h3>What I built</h3><ul>
+        <li>A store in their name with their real parts and prices.</li>
+        <li>A customer garage: save your car, see the parts that fit, recalls and maintenance.</li>
+        <li>A repair shop portal, an owner dashboard, a growth report and a 90-day marketing plan.</li>
+        <li>Put on a Shopify development store and on GitHub Pages.</li>
+      </ul></div>
+      <div class="btns"><a class="btn" style="color:var(--ink)" href="https://tunadsm79.github.io/biloxi-auto-preview/">Open the preview</a><a class="btn o" style="color:var(--ink);border-color:var(--ink)" href="https://github.com/Tunadsm79/biloxi-auto-preview">See the code</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="dark" id="ai"><div class="wrap">
+  <div class="k">How I work</div>
+  <h2>AI does the typing. I own the result.</h2>
+  <p class="lead">I treat AI like a fast crew that needs a foreman. Here's what that looks like day to day.</p>
+  <div class="ai">
+    <div><b>Plan before build</b><p>Every change starts as a written plan in plain English. Nothing gets built or changed until I've read it and said yes.</p></div>
+    <div><b>Test on real parts</b><p>Over a thousand automated tests, plus real parts through the real workflow. If it isn't tested, it isn't called working.</p></div>
+    <div><b>Backups and rollbacks</b><p>Daily backups to the shop computer. Database changes get rehearsed and a way back is ready before they go live.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="k">Contact</div>
+  <h2>Let's talk</h2>
+  <p class="lead">I'm looking for a few businesses to work with closely, and for remote roles in e-commerce operations, marketplaces and AI-assisted systems.</p>
+  <div class="contact">
+    <a class="btn" href="https://bilgeratsalvageco.com/">Bilge Rat Salvage Co.</a>
+    <a class="btn o" href="https://github.com/Tunadsm79">GitHub</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Demian San Martin · Coastal Mississippi Systems · Gulfport, Mississippi</div></footer>
+</body>
+</html>
