@@ -36,12 +36,26 @@ footer a{color:var(--accent)}
 <div class="wrap">
 <div class="kicker">Prepared by Demian San Martin for the Ecommerce Operations Manager role at Shoreside</div>
 <h1>Store operations kit</h1>
-<p class="lede">Two things your listing asks the person in this role to own: a regression check after every storefront release, and the weekly numbers for ownership and the finance partner. I built both the way I'd run them for a Shopify store selling one-off orders, subscriptions and wholesale.</p>
+<p class="lede">Two things your listing asks the person in this role to own: a regression check after every storefront release, and the weekly numbers for ownership and the finance partner. I built both the way I'd run them for a Shopify store selling one-off orders, subscriptions and wholesale, and laid out how I'd use AI to let one operator cover the whole job.</p>
 <div class="card">
 <a class="btn" href="Weekly-Ops-KPIs-and-Finance-Data-Drop.xlsx" download>Download the weekly KPI and finance sheet (.xlsx)</a>
+<a class="btn alt" href="#ai">How I'd use AI in this job</a>
 <a class="btn alt" href="#checklist">Read the release checklist</a>
 <p class="small">The sheet has two tabs: Weekly KPIs (AOV, subscription churn, CS load, on-time shipping, refunds, chargebacks, wholesale AR) and a Finance Data Drop by SKU and channel that works out net sales, COGS and contribution margin. Formulas are built in; the yellow cells are the inputs. Row 5 on each tab is a made-up example row to show the format.</p>
 </div>
+
+<h2 id="ai">How I'd use AI in this job</h2>
+<p>AI is how I work every day. I don't write code by hand; I plan the system, direct the AI that builds it, test it on real work and run it. At the salvage yard that produced a full parts system: phone photos in, AI research on each part, evidence rules that decide what counts as verified, a human review, then listings out to eBay and Shopify, all backed by 1,240 automated tests. For Shoreside, I'd put the same approach on the jobs that eat an operator's week, always with a person checking before anything reaches a customer:</p>
+<table>
+<tr><th>Job in your listing</th><th>Where AI does the heavy lifting</th><th>The human check</th></tr>
+<tr><td>Customer service across email and chat</td><td>Drafts replies from order data and your policies; sorts tickets by urgency; flags refund and chargeback risks early</td><td>I read and send every reply; anything unusual gets handled by hand</td></tr>
+<tr><td>Compliance review of copy and ads</td><td>Checks every new product page, banner and ad line against your approved-claims list and flags anything that reads like a health or efficacy claim</td><td>Flagged items go to whoever signs off on compliance; nothing ships on AI's word alone</td></tr>
+<tr><td>Weekly KPIs and the finance data drop</td><td>Pulls the week's Shopify numbers into the sheet and writes a first draft of "what moved and why"</td><td>I check the numbers against Shopify and rewrite the summary before it goes out</td></tr>
+<tr><td>Suppliers and inventory</td><td>Drafts POs and supplier emails, keeps a running log of what each supplier promised, warns when weeks-of-cover drops below target</td><td>I approve every PO and make the calls</td></tr>
+<tr><td>Product owner work with developers</td><td>Turns a problem into a clear ticket with steps to reproduce; writes test cases for each release</td><td>I run the checklist below myself before calling a release done</td></tr>
+<tr><td>State shipping restrictions</td><td>Keeps a watch list of rule changes by state and drafts the Shopify setting updates</td><td>I verify against the official source before changing anything</td></tr>
+</table>
+<p class="small">The point isn't to replace judgment. It's to give one operator the reach of a small team, so the hours go to suppliers, the finance session and the store roadmap.</p>
 
 <h2 id="checklist">Release regression checklist</h2>
 <p>Run after every storefront release, on desktop and phone, before telling anyone it's done. Anything that fails gets a ticket with steps to reproduce, a screenshot, and the device it failed on. Takes about 30 minutes once it's routine.</p>
