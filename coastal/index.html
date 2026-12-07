@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coastal Mississippi Systems · AI-run stores and back offices for Gulf Coast businesses</title>
 <meta name="description" content="One local person who puts AI to work for Gulf Coast small businesses: online stores, listings, customer replies, reports and back office. Built with AI, checked by a person. Gulfport, Mississippi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0c2433;--navy2:#123447;--sea:#1f8a8a;--sand:#f3ece0;--sun:#f2a33a;--ink:#13202a;--muted:#55636d;--line:#e3e7ea}
 *{box-sizing:border-box}
@@ -25,8 +27,8 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .about img.aboutLogo{max-width:280px;margin:0 auto;border-radius:0}
 
 nav.top .links a{color:#d9e4ea;text-decoration:none;font-weight:700;font-size:15px;margin-left:22px}
-nav.top .links a.cta{background:var(--sun);color:var(--navy);padding:9px 16px;border-radius:999px}
-@media(max-width:760px){nav.top .links a:not(.cta){display:none}}
+nav.top .links a.cta{white-space:nowrap;background:var(--sun);color:var(--navy);padding:9px 16px;border-radius:999px}
+@media(max-width:760px){nav.top .links a:not(.cta){display:none}nav.top a.brand.stencil{font-size:15px;letter-spacing:.03em;gap:5px}nav.top .links a.cta{white-space:nowrap;padding:8px 12px;font-size:14px;margin-left:8px}.plate .pl-name{font-size:40px!important}.plate .pl-sys span{font-size:26px!important}}
 .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 60%,#16495a 100%);color:#fff;padding:70px 0 80px}
 .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
@@ -38,6 +40,16 @@ h1 em{font-style:normal;color:var(--sun)}
 .btn.sun{background:var(--sun);color:var(--navy)}
 .btn.ghost{border:2px solid #ffffff55;color:#fff}
 .btn.navy{background:var(--navy);color:#fff}
+
+.stencil{font-family:"Big Shoulders Stencil Display","Helvetica Neue",Arial,sans-serif;font-weight:800;letter-spacing:.06em;font-size:22px}
+.stencil span{color:#f08a5d}
+.plate{width:340px;max-width:100%;margin:0 auto;border:2px solid #b9c7cf;border-radius:8px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;background:#162c3a;box-shadow:0 20px 50px #0006}
+.plate .pl-top,.plate .pl-bot{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:#8fa4b0}
+.plate .pl-name{font-family:"Big Shoulders Stencil Display","Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:50px;line-height:.92;overflow-wrap:anywhere;letter-spacing:.02em;color:#f4f1ea}
+.plate .pl-sys{display:flex;align-items:center;gap:10px}
+.plate .pl-sys span{font-family:"Big Shoulders Stencil Display","Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:32px;letter-spacing:.14em;color:#f08a5d}
+.plate .pl-sys i{flex-grow:1;height:3px;background:#f08a5d}
+.plate.small{width:300px}
 .hero .me{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px #0007;border:4px solid #ffffff22}
 .hero .me figcaption{background:#0a1c27;color:#cfdbe1;font-size:14px;padding:10px 14px}
 .facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
@@ -98,7 +110,7 @@ footer a{color:#d9e4ea}
 <body>
 
 <nav class="top"><div class="wrap">
-<a class="brand" href="#"><img src="logo.svg" alt="" width="34" height="34">Coastal Mississippi <span>Systems</span></a>
+<a class="brand stencil" href="#">COASTAL MISSISSIPPI <span>SYSTEMS</span></a>
 <div class="links"><a href="#what">What AI can do</a><a href="#proof">See it working</a><a href="#how">How it works</a><a class="cta" href="#talk">Let's sit down</a></div>
 </div></nav>
 
@@ -115,7 +127,7 @@ footer a{color:#d9e4ea}
 <div class="fact">Every claim checked. Nothing guessed.</div>
 </div>
 </div>
-<div class="logoCard"><img src="logo.svg" alt="Coastal Mississippi Systems logo"><div class="lc-name">Coastal Mississippi <span>Systems</span></div><div class="lc-tag">AI that works for local business</div></div>
+<div class="plate"><div class="pl-top"><span>MODEL CMS-01</span><span>EST. 2026</span></div><div class="pl-name">COASTAL<br>MISSISSIPPI</div><div class="pl-sys"><span>SYSTEMS</span><i></i></div><div class="pl-bot">GULFPORT · MISSISSIPPI · USA</div></div>
 </div></header>
 
 <section id="what"><div class="wrap">
@@ -184,7 +196,7 @@ footer a{color:#d9e4ea}
 </div></section>
 
 <section><div class="wrap about">
-<img class="aboutLogo" src="logo.svg" alt="Coastal Mississippi Systems logo">
+<div class="plate small"><div class="pl-top"><span>MODEL CMS-01</span><span>EST. 2026</span></div><div class="pl-name">COASTAL<br>MISSISSIPPI</div><div class="pl-sys"><span>SYSTEMS</span><i></i></div><div class="pl-bot">GULFPORT · MISSISSIPPI · USA</div></div>
 <div>
 <div class="kicker" style="color:var(--sea)">Who you'd be working with</div>
 <h2>Demian San Martin</h2>
