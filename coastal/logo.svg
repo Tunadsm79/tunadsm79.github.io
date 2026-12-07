@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Coastal Mississippi Systems logo">
+  <rect x="8" y="8" width="224" height="224" rx="44" fill="#0c2433"/>
+  <rect x="8" y="8" width="224" height="224" rx="44" fill="none" stroke="#f2a33a" stroke-width="6"/>
+  <circle cx="120" cy="96" r="38" fill="#f2a33a"/>
+  <rect x="40" y="118" width="160" height="70" fill="#0c2433"/>
+  <path d="M40 132 C 62 118, 82 118, 104 132 S 146 146, 168 132 S 196 120, 200 124" fill="none" stroke="#1f8a8a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M40 158 C 62 144, 82 144, 104 158 S 146 172, 168 158 S 196 146, 200 150" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+  <g fill="#f2a33a"><circle cx="60" cy="196" r="6"/><circle cx="120" cy="196" r="6"/><circle cx="180" cy="196" r="6"/></g>
+  <path d="M60 196 H180" stroke="#f2a33a" stroke-width="3"/>
+</svg>

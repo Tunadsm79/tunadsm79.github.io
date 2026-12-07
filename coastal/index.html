@@ -17,6 +17,13 @@ nav.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
 nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
 .brand{font-weight:900;letter-spacing:.02em;font-size:18px;text-decoration:none}
 .brand span{color:var(--sun)}
+.brand{display:flex;align-items:center;gap:10px}
+.logoCard{background:#0a1c27;border:1px solid #ffffff22;border-radius:22px;padding:34px;text-align:center;box-shadow:0 20px 50px #0006}
+.logoCard img{width:220px;height:220px;margin:0 auto 18px}
+.lc-name{font-size:26px;font-weight:900;color:#fff}.lc-name span{color:var(--sun)}
+.lc-tag{margin-top:6px;color:#9fb6c1;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+.about img.aboutLogo{max-width:280px;margin:0 auto;border-radius:0}
+
 nav.top .links a{color:#d9e4ea;text-decoration:none;font-weight:700;font-size:15px;margin-left:22px}
 nav.top .links a.cta{background:var(--sun);color:var(--navy);padding:9px 16px;border-radius:999px}
 @media(max-width:760px){nav.top .links a:not(.cta){display:none}}
@@ -91,7 +98,7 @@ footer a{color:#d9e4ea}
 <body>
 
 <nav class="top"><div class="wrap">
-<a class="brand" href="#">Coastal Mississippi <span>Systems</span></a>
+<a class="brand" href="#"><img src="logo.svg" alt="" width="34" height="34">Coastal Mississippi <span>Systems</span></a>
 <div class="links"><a href="#what">What AI can do</a><a href="#proof">See it working</a><a href="#how">How it works</a><a class="cta" href="#talk">Let's sit down</a></div>
 </div></nav>
 
@@ -108,7 +115,7 @@ footer a{color:#d9e4ea}
 <div class="fact">Every claim checked. Nothing guessed.</div>
 </div>
 </div>
-<figure class="me" style="margin:0"><img src="img/demian.jpg" alt="Demian San Martin at the salvage yard"><figcaption>Demian San Martin, at the yard where I built the system below.</figcaption></figure>
+<div class="logoCard"><img src="logo.svg" alt="Coastal Mississippi Systems logo"><div class="lc-name">Coastal Mississippi <span>Systems</span></div><div class="lc-tag">AI that works for local business</div></div>
 </div></header>
 
 <section id="what"><div class="wrap">
@@ -177,7 +184,7 @@ footer a{color:#d9e4ea}
 </div></section>
 
 <section><div class="wrap about">
-<img src="img/demian-square.jpg" alt="Demian San Martin">
+<img class="aboutLogo" src="logo.svg" alt="Coastal Mississippi Systems logo">
 <div>
 <div class="kicker" style="color:var(--sea)">Who you'd be working with</div>
 <h2>Demian San Martin</h2>
