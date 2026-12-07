@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Store operations kit for the Shoreside ecommerce role · Demian San Martin</title>
+<style>
+:root{--ink:#1d2a33;--muted:#5b6770;--line:#dfe4e8;--accent:#1f3a4d;--soft:#f4f7f9;--ok:#2f7d4f}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding:40px 22px 60px}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:30px;line-height:1.2;margin:6px 0 10px}
+h2{font-size:20px;margin:40px 0 6px;padding-top:18px;border-top:2px solid var(--accent)}
+h3{font-size:15px;margin:22px 0 6px;color:var(--accent)}
+p{margin:8px 0}
+.lede{font-size:17px;color:var(--muted)}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:16px 0}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:bold;margin:6px 8px 6px 0}
+.btn.alt{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+ul.check{list-style:none;padding:0;margin:6px 0}
+ul.check li{padding:7px 0 7px 30px;border-bottom:1px solid var(--line);position:relative}
+ul.check li:before{content:"";position:absolute;left:4px;top:10px;width:14px;height:14px;border:2px solid var(--accent);border-radius:3px}
+.small{font-size:13px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{color:var(--accent)}
+@media print{.btn{display:none}h2{break-before:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="kicker">Prepared by Demian San Martin for the Ecommerce Operations Manager role at Shoreside</div>
+<h1>Store operations kit</h1>
+<p class="lede">Two things your listing asks the person in this role to own: a regression check after every storefront release, and the weekly numbers for ownership and the finance partner. I built both the way I'd run them for a Shopify store selling one-off orders, subscriptions and wholesale.</p>
+<div class="card">
+<a class="btn" href="Weekly-Ops-KPIs-and-Finance-Data-Drop.xlsx" download>Download the weekly KPI and finance sheet (.xlsx)</a>
+<a class="btn alt" href="#checklist">Read the release checklist</a>
+<p class="small">The sheet has two tabs: Weekly KPIs (AOV, subscription churn, CS load, on-time shipping, refunds, chargebacks, wholesale AR) and a Finance Data Drop by SKU and channel that works out net sales, COGS and contribution margin. Formulas are built in; the yellow cells are the inputs. Row 5 on each tab is a made-up example row to show the format.</p>
+</div>
+
+<h2 id="checklist">Release regression checklist</h2>
+<p>Run after every storefront release, on desktop and phone, before telling anyone it's done. Anything that fails gets a ticket with steps to reproduce, a screenshot, and the device it failed on. Takes about 30 minutes once it's routine.</p>
+
+<h3>1. Checkout</h3>
+<ul class="check">
+<li>Guest checkout completes with a test order, and the confirmation email arrives with the right items and totals</li>
+<li>Logged-in checkout completes and the order shows in the customer's account</li>
+<li>A discount code applies, and one that shouldn't stack is refused</li>
+<li>Shipping rates show correctly for a normal address</li>
+<li>An address in a restricted state is blocked for restricted products, with a clear message to the customer</li>
+<li>Tax calculates on a taxable address</li>
+<li>Express payments (Shop Pay, Apple Pay, Google Pay) open and complete</li>
+<li>Order lands in the fulfillment queue / 3PL feed as expected</li>
+</ul>
+
+<h3>2. Subscriptions</h3>
+<ul class="check">
+<li>Subscribe-and-save option shows on the product page with the right price and frequency</li>
+<li>First subscription order checks out and creates the subscription</li>
+<li>Customer portal: skip, swap product, change date, change address, cancel all work</li>
+<li>A test renewal bills correctly, and a failed payment triggers the dunning email</li>
+</ul>
+
+<h3>3. Accounts and wholesale</h3>
+<ul class="check">
+<li>Log in, password reset, order history and saved addresses work</li>
+<li>Wholesale login shows wholesale pricing, never to a retail account</li>
+<li>A test B2B order goes through with the right payment terms</li>
+</ul>
+
+<h3>4. Search, navigation and product pages</h3>
+<ul class="check">
+<li>Search returns the right products for brand names, product names and common misspellings</li>
+<li>Collections, filters and menu links all open and nothing points to a 404</li>
+<li>Out-of-stock products show correctly and can't be bought</li>
+</ul>
+
+<h3>5. Compliance</h3>
+<ul class="check">
+<li>Any product page, banner or copy changed in this release matches the approved claims list, with no new health or efficacy claims</li>
+<li>Required disclaimers are still present on product pages and at checkout</li>
+</ul>
+
+<h3>6. Phone</h3>
+<ul class="check">
+<li>Run sections 1 and 2 on an iPhone (Safari) and an Android phone (Chrome): layout, add to cart, checkout buttons, portal</li>
+</ul>
+
+<h3>7. Tracking and wrap-up</h3>
+<ul class="check">
+<li>Purchase events fire in analytics and in the email platform (so post-purchase flows trigger)</li>
+<li>Test orders refunded and cancelled, test subscriptions removed</li>
+<li>Release noted with date, what changed, pass/fail, and who to call to roll back if something breaks later</li>
+</ul>
+
+<h2>The weekly rhythm</h2>
+<table>
+<tr><th>When</th><th>What</th></tr>
+<tr><td>Monday</td><td>Fill the Weekly KPIs row and send it to ownership with two or three lines on what moved and why.</td></tr>
+<tr><td>Before the finance session</td><td>Send the Finance Data Drop by SKU and channel, flag anything unusual: big refunds, a supplier cost change, a promo that ran.</td></tr>
+<tr><td>After the session</td><td>Turn the findings into tickets and supplier asks: pricing, promo, SKU mix, terms. Report back the next week on what changed.</td></tr>
+<tr><td>After every release</td><td>Run the checklist above before calling it done.</td></tr>
+</table>
+
+<footer>
+<p><strong>Demian San Martin</strong> · Gulfport, Mississippi · registered Shopify Partner (Coastal Mississippi Systems)<br>
+I built a Gulf Coast salvage yard's online parts operation from scratch: SKU inventory, a verification check on every listing, eBay and Shopify kept in sync, every sale recorded back into the yard's own records.</p>
+<p><a href="https://tunadsm79.github.io/">Portfolio</a> · <a href="https://tunadsm79.github.io/resume/">Resume</a> · <a href="https://bilgeratsalvageco.com/">Bilge Rat store</a></p>
+<p class="small">Independent sample prepared for a job application. Not made by or for Shoreside.</p>
+</footer>
+</div>
+<script>window.CSMS_PAGE="Shoreside ops kit";
+var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
+(function(){try{
+  var PAGE=window.CSMS_PAGE||'preview';
+  var q=new URLSearchParams(location.search);
+  if(q.get('me')==='1'){localStorage.setItem('csms_me','1')}
+  if(q.get('me')==='0'){localStorage.removeItem('csms_me')}
+  if(localStorage.getItem('csms_me')==='1')return;
+  var day=new Date().toISOString().slice(0,10),k='csms_seen_'+PAGE.replace(/\W+/g,'_');
+  if(localStorage.getItem(k)===day)return;
+  localStorage.setItem(k,day);
+  var ua=navigator.userAgent,dev=/iPad|Tablet/i.test(ua)?'Tablet':(/Mobi|Android|iPhone/i.test(ua)?'Phone':'Computer');
+  var t=new Date().toLocaleString('en-US',{timeZone:'America/Chicago',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  var src=q.get('r')?('Tagged link: '+q.get('r')):(document.referrer?document.referrer:'Direct link (email, text or typed in)');
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({access_key:W3K,subject:'Someone opened the '+PAGE,from_name:'Preview alert',
+      message:'The '+PAGE+' was just opened.',when:t+' (Central time)',first_page:(location.hash||'#start').slice(1),came_from:src,device:dev,screen:screen.width+'x'+screen.height,language:navigator.language})});
+}catch(e){}})();
+</script>
+
+</body>
+</html>
