@@ -130,5 +130,24 @@ footer a{color:var(--navy);font-weight:600;text-decoration:none;margin-right:16p
   <div><strong>Demian San Martin</strong><br>228-213-6992 &middot; demiansanmartin746@gmail.com</div>
   <div><a href="https://tunadsm79.github.io/?r=bluemoon">Portfolio</a><a href="https://tunadsm79.github.io/resume/">Resume</a><a href="https://bilgeratsalvageco.com/">My store</a></div>
 </div></footer>
+<script>window.CSMS_PAGE='Blue Moon sample page';
+var W3K='793880fe-3883-4ca7-bd3a-c33b97d4d3ba';
+(function(){try{
+  var PAGE=window.CSMS_PAGE||'preview';
+  var q=new URLSearchParams(location.search);
+  if(q.get('me')==='1'){localStorage.setItem('csms_me','1')}
+  if(q.get('me')==='0'){localStorage.removeItem('csms_me')}
+  if(localStorage.getItem('csms_me')==='1')return;
+  var day=new Date().toISOString().slice(0,10),k='csms_seen_'+PAGE.replace(/\W+/g,'_');
+  if(localStorage.getItem(k)===day)return;
+  localStorage.setItem(k,day);
+  var ua=navigator.userAgent,dev=/iPad|Tablet/i.test(ua)?'Tablet':(/Mobi|Android|iPhone/i.test(ua)?'Phone':'Computer');
+  var t=new Date().toLocaleString('en-US',{timeZone:'America/Chicago',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  var src=q.get('r')?('Tagged link: '+q.get('r')):(document.referrer?document.referrer:'Direct link (email, text or typed in)');
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({access_key:W3K,subject:'Someone opened the '+PAGE,from_name:'Preview alert',
+      message:'The '+PAGE+' was just opened.',when:t+' (Central time)',first_page:(location.hash||'#start').slice(1),came_from:src,device:dev,screen:screen.width+'x'+screen.height,language:navigator.language})});
+}catch(e){}})();
+</script>
 </body>
 </html>
