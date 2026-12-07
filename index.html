@@ -80,7 +80,7 @@ section.alt + section{border-top:0}
 .tiles div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:10px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
 .tiles b{font:900 clamp(32px,3.8vw,46px)/1 "Saira Condensed",sans-serif}.tiles span{margin-top:6px;font-size:14px;color:var(--mute)}
 .fn{font-size:13px;color:var(--mute);margin-top:16px}
-@media(max-width:860px){.res{grid-template-columns:1fr}}
+@media(max-width:860px){.res{grid-template-columns:1fr}#results .tiles{grid-template-columns:1fr 1fr!important}}
 .shot{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 14px 34px -18px #0000004d}
 .shot img{width:100%;height:auto}
 .shot figcaption{padding:14px 18px;font-size:15px;color:var(--mute);border-top:1px solid var(--line)}
@@ -150,8 +150,8 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
   <p>I'm Demian San Martin. I set up AI automation for small businesses: the store, the listings, the back office, and the workflow that ties it all together. I build it with AI, and I'm upfront about that. It's how one person delivers what used to take a team.</p>
   <div class="btns"><a class="btn a" href="#today">See what I built today</a><a class="btn o" href="#contact">Get in touch</a></div>
   <div class="facts">
-    <div><b>+62%</b><span>Net eBay sales in 115 days</span></div>
-    <div><b>447+</b><span>Parts listed and live</span></div>
+    <div><b>Grew</b><span>A salvage yard's eBay sales, one person</span></div>
+    <div><b>Built</b><span>Its online parts operation from scratch</span></div>
     <div><b>1,240</b><span>Automated tests in my parts system</span></div>
     <div><b>1 day</b><span>Biloxi Auto preview, idea to live</span></div>
   </div>
@@ -202,7 +202,7 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
 
   <div class="subh"><h3>The back office</h3><span>The screens I run the business from every day.</span></div>
   <div class="g2" style="grid-template-columns:1fr">
-    <figure class="shot"><img src="br-sales.jpg" alt="Sales by month for 2026: $40,886.74 from 117 sales" loading="lazy"><figcaption><b>Sales.</b> Every sale recorded from eBay automatically: $40,886.74 from 117 sales so far in 2026, month by month, with the latest sales underneath.</figcaption></figure>
+    
   </div>
   <div class="g2">
     <figure class="shot"><img src="br-review.jpg" alt="Review queue with tabs: needs you, ready to review, listed on eBay 254" loading="lazy"><figcaption><b>Review desk.</b> Every part moves through confirm, price, listing, approve and eBay. 254 listed on eBay when this was taken.</figcaption></figure>
@@ -249,23 +249,16 @@ footer{color:var(--mute);font-size:14px;padding:26px 0;border-top:1px solid var(
 </div></section>
 <section id="results"><div class="wrap">
   <div class="k">Results</div>
-  <h2>115 days, side by side</h2>
-  <p class="lead">What happened when I took over the online parts side of a Gulf Coast marine salvage yard and ran it with my system. The yard isn't named here.</p>
-  <div class="res">
-    <div class="bars">
-      <div class="rb"><h4>Net eBay sales <span>+62%</span></h4>
-        <div class="rl"><span>Before</span><i style="width:46%"></i></div><div class="rl a"><span>After</span><i style="width:74.5%"></i></div></div>
-      <div class="rb"><h4>Parts sold <span>+117%</span></h4>
-        <div class="rl"><span>Before</span><i style="width:46%"></i></div><div class="rl a"><span>After</span><i style="width:100%"></i></div></div>
-    </div>
-    <div class="tiles">
-      <div><b>447+</b><span>Parts listed and live</span></div>
-      <div><b>$161K+</b><span>In listed inventory value</span></div>
-      <div><b>115</b><span>Days, compared side by side</span></div>
+  <h2>What I built at a salvage yard</h2>
+  <p class="lead">I took over the online parts side of a Gulf Coast marine salvage yard and ran it with my system. The yard's eBay sales grew, with one person running it. The yard isn't named here.</p>
+  <div class="res" style="grid-template-columns:1fr">
+    <div class="tiles" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+      <div><b>Built</b><span>The online parts operation, from scratch</span></div>
+      <div><b>Grew</b><span>The yard's eBay sales</span></div>
+      <div><b>Every part</b><span>Tracked from teardown to sale</span></div>
       <div><b>1</b><span>Person running it</span></div>
     </div>
   </div>
-  <p class="fn">Compared with the same length of time before I started.</p>
   <a class="next" href="#booth">What I'm building next</a>
 </div></section>
 <section class="alt" id="booth"><div class="wrap">
